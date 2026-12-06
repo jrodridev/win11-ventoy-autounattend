@@ -1,0 +1,31 @@
+# Imágenes de disco y sistemas operativos (NO subir a GitHub)
+*.iso
+*.ISO
+*.img
+*.IMG
+*.wim
+*.WIM
+*.esd
+*.ESD
+*.vhd
+*.vhdx
+*.vmdk
+*.ova
+*.ovf
+
+# Archivos comprimidos pesados
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
+# Archivos del sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak

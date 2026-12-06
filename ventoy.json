@@ -1,0 +1,8 @@
+{
+    "auto_install": [
+        {
+            "image": "/OS/Windows11_Client_x64_es-mx_26300_9457.iso",
+            "template": "/ventoy/autounattend.xml"
+        }
+    ]
+}
